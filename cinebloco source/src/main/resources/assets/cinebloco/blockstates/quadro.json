@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "cinebloco:block/quadro_vazio"
+    },
+    "facing=up": {
+      "model": "cinebloco:block/quadro_vazio"
+    },
+    "facing=north": {
+      "model": "cinebloco:block/quadro_vazio"
+    },
+    "facing=south": {
+      "model": "cinebloco:block/quadro_vazio"
+    },
+    "facing=west": {
+      "model": "cinebloco:block/quadro_vazio"
+    },
+    "facing=east": {
+      "model": "cinebloco:block/quadro_vazio"
+    }
+  }
+}

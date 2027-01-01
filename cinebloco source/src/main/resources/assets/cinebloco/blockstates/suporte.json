@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cinebloco:block/suporte"
+    },
+    "facing=east": {
+      "model": "cinebloco:block/suporte",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "cinebloco:block/suporte",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cinebloco:block/suporte",
+      "y": 270
+    }
+  }
+}

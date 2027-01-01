@@ -1,0 +1,35 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="perafone_calls"
+version="1.12.0-neo.7-camera-startup-fix"
+displayName="Perafone Connect"
+description="NeoForge 1.21.1 phone assembly, repairs, AI app builder, PeraStore, games, email, browser and bank."
+[[mixins]]
+config="perafone_calls.mixins.json"
+[[dependencies.perafone_calls]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.perafone_calls]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,21.2)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.perafone_calls]]
+modId="cinebloco"
+type="required"
+versionRange="[1.0.2-beta,1.0.3)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.perafone_calls]]
+modId="rinku"
+type="optional"
+versionRange="[3.0.4,3.1)"
+ordering="AFTER"
+side="CLIENT"

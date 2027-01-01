@@ -1,0 +1,154 @@
+{
+ "loader": "forge:separate_transforms",
+ "gui_light": "front",
+ "base": {
+  "parent": "cinebloco:block/tv_crt_inteiro",
+  "display": {
+   "gui": {
+    "rotation": [
+     12.0,
+     160.0,
+     0.0
+    ],
+    "translation": [
+     0.025,
+     -1.805,
+     0
+    ],
+    "scale": [
+     0.5843,
+     0.5843,
+     0.5843
+    ]
+   },
+   "firstperson_righthand": {
+    "rotation": [
+     -8,
+     160,
+     0
+    ],
+    "translation": [
+     -1.264,
+     1.634,
+     -0.686
+    ],
+    "scale": [
+     0.25,
+     0.25,
+     0.25
+    ]
+   },
+   "thirdperson_righthand": {
+    "rotation": [
+     54.0,
+     -18.0,
+     -0.0
+    ],
+    "translation": [
+     -3.33,
+     0.29,
+     1.31
+    ],
+    "scale": [
+     0.3,
+     0.3,
+     0.3
+    ]
+   },
+   "ground": {
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "translation": [
+     0.0,
+     2.0,
+     -0.188
+    ],
+    "scale": [
+     0.25,
+     0.25,
+     0.25
+    ]
+   },
+   "fixed": {
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "translation": [
+     0.0,
+     -2.333,
+     -0.438
+    ],
+    "scale": [
+     0.5833,
+     0.5833,
+     0.5833
+    ]
+   },
+   "firstperson_lefthand": {
+    "rotation": [
+     -8,
+     160,
+     0
+    ],
+    "translation": [
+     -1.264,
+     1.634,
+     -0.686
+    ],
+    "scale": [
+     0.25,
+     0.25,
+     0.25
+    ]
+   },
+   "thirdperson_lefthand": {
+    "rotation": [
+     54.0,
+     -18.0,
+     -0.0
+    ],
+    "translation": [
+     -3.33,
+     0.29,
+     1.31
+    ],
+    "scale": [
+     0.3,
+     0.3,
+     0.3
+    ]
+   }
+  },
+  "textures": {
+   "0": "cinebloco:item/mao/tv_crt_apagado",
+   "particle": "cinebloco:block/tv_tubo"
+  }
+ },
+ "perspectives": {
+  "gui": {
+   "parent": "cinebloco:item/icone/tv_crt"
+  }
+ },
+ "textures": {
+  "particle": "cinebloco:block/tv_tubo"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "cinebloco:aceso": 0.5
+   },
+   "model": "cinebloco:item/tv_crt_chuvisco"
+  },
+  {
+   "predicate": {
+    "cinebloco:aceso": 1
+   },
+   "model": "cinebloco:item/tv_crt_aceso"
+  }
+ ]
+}

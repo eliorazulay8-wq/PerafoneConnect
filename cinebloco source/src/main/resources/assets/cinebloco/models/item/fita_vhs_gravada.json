@@ -1,0 +1,281 @@
+{
+ "loader": "forge:separate_transforms",
+ "gui_light": "front",
+ "base": {
+  "credit": "CineBloco: tools/gerar_moderna.py (desenho em tools/modelos/fitas.py)",
+  "render_type": "minecraft:cutout",
+  "texture_size": [
+   128,
+   128
+  ],
+  "textures": {
+   "0": "cinebloco:item/fita_vhs_gravada",
+   "particle": "cinebloco:item/fita_vhs_gravada"
+  },
+  "elements": [
+   {
+    "name": "corpo",
+    "from": [
+     1.75,
+     4.5,
+     7.2
+    ],
+    "to": [
+     14.25,
+     11.5,
+     8.8
+    ],
+    "faces": {
+     "up": {
+      "uv": [
+       0.0,
+       13.625,
+       6.25,
+       14.375
+      ],
+      "texture": "#0"
+     },
+     "down": {
+      "uv": [
+       6.25,
+       13.625,
+       12.5,
+       14.375
+      ],
+      "texture": "#0"
+     },
+     "east": {
+      "uv": [
+       12.5,
+       0.0,
+       13.25,
+       3.5
+      ],
+      "texture": "#0"
+     },
+     "west": {
+      "uv": [
+       13.25,
+       0.0,
+       14.0,
+       3.5
+      ],
+      "texture": "#0"
+     },
+     "north": {
+      "uv": [
+       0.0,
+       7.0,
+       6.25,
+       10.5
+      ],
+      "texture": "#0"
+     },
+     "south": {
+      "uv": [
+       0.0,
+       0.0,
+       12.5,
+       7.0
+      ],
+      "texture": "#0"
+     }
+    }
+   },
+   {
+    "name": "etiqueta",
+    "from": [
+     2.5,
+     8.95,
+     8.82
+    ],
+    "to": [
+     13.5,
+     11.0,
+     8.82
+    ],
+    "faces": {
+     "south": {
+      "uv": [
+       0.0,
+       10.5,
+       11.0,
+       12.5
+      ],
+      "texture": "#0"
+     }
+    }
+   },
+   {
+    "name": "lombada",
+    "from": [
+     2.25,
+     11.52,
+     7.45
+    ],
+    "to": [
+     13.75,
+     11.52,
+     8.55
+    ],
+    "faces": {
+     "up": {
+      "uv": [
+       0.0,
+       12.5,
+       11.5,
+       13.625
+      ],
+      "texture": "#0"
+     }
+    }
+   }
+  ],
+  "display": {
+   "gui": {
+    "rotation": [
+     15.0,
+     -20.0,
+     0.0
+    ],
+    "translation": [
+     -0.0,
+     -0.0,
+     0
+    ],
+    "scale": [
+     1.1974,
+     1.1974,
+     1.1974
+    ]
+   },
+   "ground": {
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "translation": [
+     0,
+     2,
+     0
+    ],
+    "scale": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "fixed": {
+    "rotation": [
+     0,
+     180,
+     0
+    ],
+    "translation": [
+     0,
+     0,
+     -0.5
+    ],
+    "scale": [
+     1.2,
+     1.2,
+     1.2
+    ]
+   },
+   "thirdperson_righthand": {
+    "rotation": [
+     -1.4,
+     -21.36,
+     -23.02
+    ],
+    "translation": [
+     0.0,
+     -2.0,
+     0.0
+    ],
+    "scale": [
+     0.45,
+     0.45,
+     0.45
+    ]
+   },
+   "thirdperson_lefthand": {
+    "rotation": [
+     -1.4,
+     -21.36,
+     -23.02
+    ],
+    "translation": [
+     0.0,
+     -2.0,
+     0.0
+    ],
+    "scale": [
+     0.45,
+     0.45,
+     0.45
+    ]
+   },
+   "firstperson_righthand": {
+    "rotation": [
+     0,
+     -20,
+     -5
+    ],
+    "translation": [
+     0.5,
+     3.5,
+     -2
+    ],
+    "scale": [
+     0.42,
+     0.42,
+     0.42
+    ]
+   },
+   "firstperson_lefthand": {
+    "rotation": [
+     0,
+     20,
+     5
+    ],
+    "translation": [
+     0.5,
+     3.5,
+     -2
+    ],
+    "scale": [
+     0.42,
+     0.42,
+     0.42
+    ]
+   },
+   "head": {
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "translation": [
+     0,
+     6,
+     0
+    ],
+    "scale": [
+     0.8,
+     0.8,
+     0.8
+    ]
+   }
+  }
+ },
+ "perspectives": {
+  "gui": {
+   "parent": "cinebloco:item/icone/fita_vhs_gravada"
+  }
+ },
+ "textures": {
+  "particle": "cinebloco:item/fita_vhs_gravada"
+ }
+}

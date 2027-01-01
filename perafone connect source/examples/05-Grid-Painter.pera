@@ -1,0 +1,26 @@
+app Grid Painter
+color #394C68
+script
+var x = 0
+var y = 0
+var mark_x = 0
+var mark_y = 0
+on draw
+  set y = 20
+  repeat 7
+    set x = 0
+    repeat 7
+      rect x,y,18,18,"#34556C"
+      set x = x + 20
+    end
+    set y = y + 20
+  end
+  rect mark_x,mark_y+20,18,18,"#69D5AB"
+  text 5,5,"Tap the grid","#FFFFFF"
+end
+on tap
+  if touch_y >= 20 and touch_y < 160
+    set mark_x = (touch_x/20)*20
+    set mark_y = ((touch_y-20)/20)*20
+  end
+end

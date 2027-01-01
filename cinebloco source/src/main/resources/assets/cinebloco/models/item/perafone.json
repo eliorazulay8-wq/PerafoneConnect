@@ -1,0 +1,457 @@
+{
+ "loader": "forge:separate_transforms",
+ "gui_light": "front",
+ "base": {
+  "credit": "CineBloco: tools/gerar_moderna.py (desenho em tools/modelos/celular.py)",
+  "render_type": "minecraft:cutout",
+  "texture_size": [
+   128,
+   128
+  ],
+  "textures": {
+   "0": "cinebloco:item/perafone",
+   "particle": "cinebloco:item/perafone"
+  },
+  "elements": [
+   {
+    "name": "corpo",
+    "from": [
+     5,
+     1.75,
+     7.75
+    ],
+    "to": [
+     11,
+     14.25,
+     8.25
+    ],
+    "faces": {
+     "up": {
+      "uv": [
+       9.0,
+       6.875,
+       12.0,
+       7.125
+      ],
+      "texture": "#0"
+     },
+     "down": {
+      "uv": [
+       8.5,
+       7.125,
+       11.5,
+       7.375
+      ],
+      "texture": "#0"
+     },
+     "east": {
+      "uv": [
+       11.75,
+       0.0,
+       12.0,
+       6.25
+      ],
+      "texture": "#0"
+     },
+     "west": {
+      "uv": [
+       12.0,
+       0.0,
+       12.25,
+       6.25
+      ],
+      "texture": "#0"
+     },
+     "north": {
+      "uv": [
+       5.75,
+       0.0,
+       8.75,
+       6.25
+      ],
+      "texture": "#0"
+     },
+     "south": {
+      "uv": [
+       8.75,
+       0.0,
+       11.75,
+       6.25
+      ],
+      "texture": "#0",
+      "tintindex": 0
+     }
+    }
+   },
+   {
+    "name": "tela",
+    "from": [
+     5.125,
+     1.875,
+     7.73
+    ],
+    "to": [
+     10.875,
+     14.125,
+     7.73
+    ],
+    "faces": {
+     "north": {
+      "uv": [
+       0.0,
+       0.0,
+       5.75,
+       12.25
+      ],
+      "texture": "#0"
+     }
+    }
+   },
+   {
+    "name": "lente",
+    "from": [
+     5.5,
+     12.5,
+     8.25
+    ],
+    "to": [
+     6.75,
+     13.75,
+     8.375
+    ],
+    "faces": {
+     "south": {
+      "uv": [
+       5.75,
+       6.25,
+       8.25,
+       8.75
+      ],
+      "texture": "#0"
+     }
+    }
+   },
+   {
+    "name": "logo",
+    "from": [
+     7.25,
+     6.5,
+     8.27
+    ],
+    "to": [
+     8.75,
+     8.5,
+     8.27
+    ],
+    "faces": {
+     "south": {
+      "uv": [
+       12.25,
+       6.125,
+       15.25,
+       10.125
+      ],
+      "texture": "#0"
+     }
+    },
+    "shade": false,
+    "forge_data": {
+     "block_light": 15,
+     "sky_light": 15
+    }
+   },
+   {
+    "name": "botao_liga",
+    "from": [
+     4.875,
+     9.5,
+     7.875
+    ],
+    "to": [
+     5,
+     10.75,
+     8.125
+    ],
+    "faces": {
+     "up": {
+      "uv": [
+       12.125,
+       7.25,
+       12.25,
+       7.375
+      ],
+      "texture": "#0"
+     },
+     "down": {
+      "uv": [
+       15.875,
+       7.25,
+       16.0,
+       7.375
+      ],
+      "texture": "#0"
+     },
+     "east": {
+      "uv": [
+       9.875,
+       6.25,
+       10.0,
+       6.875
+      ],
+      "texture": "#0"
+     },
+     "west": {
+      "uv": [
+       10.0,
+       6.25,
+       10.125,
+       6.875
+      ],
+      "texture": "#0"
+     },
+     "north": {
+      "uv": [
+       10.125,
+       6.25,
+       10.25,
+       6.875
+      ],
+      "texture": "#0"
+     },
+     "south": {
+      "uv": [
+       10.25,
+       6.25,
+       10.375,
+       6.875
+      ],
+      "texture": "#0"
+     }
+    }
+   },
+   {
+    "name": "botao_vol",
+    "from": [
+     4.875,
+     11.25,
+     7.875
+    ],
+    "to": [
+     5,
+     13,
+     8.125
+    ],
+    "faces": {
+     "up": {
+      "uv": [
+       11.125,
+       7.375,
+       11.25,
+       7.5
+      ],
+      "texture": "#0"
+     },
+     "down": {
+      "uv": [
+       11.25,
+       7.375,
+       11.375,
+       7.5
+      ],
+      "texture": "#0"
+     },
+     "east": {
+      "uv": [
+       8.5,
+       6.25,
+       8.625,
+       7.125
+      ],
+      "texture": "#0"
+     },
+     "west": {
+      "uv": [
+       8.625,
+       6.25,
+       8.75,
+       7.125
+      ],
+      "texture": "#0"
+     },
+     "north": {
+      "uv": [
+       8.75,
+       6.25,
+       8.875,
+       7.125
+      ],
+      "texture": "#0"
+     },
+     "south": {
+      "uv": [
+       8.875,
+       6.25,
+       9.0,
+       7.125
+      ],
+      "texture": "#0"
+     }
+    }
+   }
+  ],
+  "display": {
+   "gui": {
+    "rotation": [
+     15,
+     -30,
+     0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.1,
+     1.1,
+     1.1
+    ]
+   },
+   "ground": {
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "translation": [
+     0,
+     2,
+     0
+    ],
+    "scale": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "fixed": {
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "translation": [
+     0,
+     0,
+     -0.5
+    ],
+    "scale": [
+     1.2,
+     1.2,
+     1.2
+    ]
+   },
+   "thirdperson_righthand": {
+    "rotation": [
+     159.28,
+     35.4,
+     -150.16
+    ],
+    "translation": [
+     0.97,
+     0.19,
+     -0.09
+    ],
+    "scale": [
+     0.55,
+     0.55,
+     0.55
+    ]
+   },
+   "thirdperson_lefthand": {
+    "rotation": [
+     159.28,
+     35.4,
+     -150.16
+    ],
+    "translation": [
+     0.97,
+     0.19,
+     -0.09
+    ],
+    "scale": [
+     0.55,
+     0.55,
+     0.55
+    ]
+   },
+   "firstperson_righthand": {
+    "rotation": [
+     0,
+     160,
+     5
+    ],
+    "translation": [
+     0.5,
+     3.5,
+     -2
+    ],
+    "scale": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "firstperson_lefthand": {
+    "rotation": [
+     0,
+     200,
+     -5
+    ],
+    "translation": [
+     0.5,
+     3.5,
+     -2
+    ],
+    "scale": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "head": {
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "translation": [
+     0,
+     6,
+     0
+    ],
+    "scale": [
+     0.8,
+     0.8,
+     0.8
+    ]
+   }
+  }
+ },
+ "perspectives": {
+  "gui": {
+   "parent": "cinebloco:item/icone/perafone"
+  }
+ },
+ "textures": {
+  "particle": "cinebloco:item/perafone"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "cinebloco:tela": 1
+   },
+   "model": "cinebloco:item/perafone_ligado"
+  }
+ ]
+}

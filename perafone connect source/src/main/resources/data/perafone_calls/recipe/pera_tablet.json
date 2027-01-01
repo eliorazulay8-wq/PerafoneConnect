@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "DPD",
+    "MOM",
+    "BBB"
+  ],
+  "key": {
+    "D": {
+      "item": "perafone_calls:part_display"
+    },
+    "P": {
+      "item": "perafone_calls:part_mainboard"
+    },
+    "M": {
+      "item": "perafone_calls:part_memory"
+    },
+    "O": {
+      "item": "perafone_calls:os_module"
+    },
+    "B": {
+      "item": "perafone_calls:part_battery"
+    }
+  },
+  "result": {
+    "id": "perafone_calls:pera_tablet",
+    "count": 1
+  }
+}

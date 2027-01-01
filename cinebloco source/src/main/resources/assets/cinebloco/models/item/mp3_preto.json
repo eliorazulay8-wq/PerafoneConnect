@@ -1,0 +1,281 @@
+{
+ "loader": "forge:separate_transforms",
+ "gui_light": "front",
+ "base": {
+  "credit": "CineBloco: tools/gerar_moderna.py (desenho em tools/modelos/perapod.py)",
+  "render_type": "minecraft:cutout",
+  "texture_size": [
+   256,
+   256
+  ],
+  "textures": {
+   "0": "cinebloco:item/mp3_preto",
+   "particle": "cinebloco:item/mp3_preto"
+  },
+  "elements": [
+   {
+    "name": "corpo",
+    "from": [
+     5.0,
+     3.0,
+     7.55
+    ],
+    "to": [
+     11.0,
+     13.0,
+     8.45
+    ],
+    "faces": {
+     "up": {
+      "uv": [
+       11.75,
+       2.75,
+       14.75,
+       3.1875
+      ],
+      "texture": "#0"
+     },
+     "down": {
+      "uv": [
+       11.75,
+       3.1875,
+       14.75,
+       3.625
+      ],
+      "texture": "#0"
+     },
+     "east": {
+      "uv": [
+       6.0,
+       0.0,
+       6.4375,
+       5.0
+      ],
+      "texture": "#0"
+     },
+     "west": {
+      "uv": [
+       6.4375,
+       0.0,
+       6.875,
+       5.0
+      ],
+      "texture": "#0"
+     },
+     "north": {
+      "uv": [
+       0.0,
+       0.0,
+       3.0,
+       5.0
+      ],
+      "texture": "#0"
+     },
+     "south": {
+      "uv": [
+       3.0,
+       0.0,
+       6.0,
+       5.0
+      ],
+      "texture": "#0"
+     }
+    }
+   },
+   {
+    "name": "tela",
+    "from": [
+     5.55,
+     8.775,
+     8.469999999999999
+    ],
+    "to": [
+     10.45,
+     12.45,
+     8.469999999999999
+    ],
+    "faces": {
+     "south": {
+      "uv": [
+       6.875,
+       0.0,
+       11.75,
+       3.6875
+      ],
+      "texture": "#0"
+     }
+    }
+   },
+   {
+    "name": "roda",
+    "from": [
+     6.15,
+     4.15,
+     8.469999999999999
+    ],
+    "to": [
+     9.85,
+     7.85,
+     8.469999999999999
+    ],
+    "faces": {
+     "south": {
+      "uv": [
+       11.75,
+       0.0,
+       14.5,
+       2.75
+      ],
+      "texture": "#0"
+     }
+    }
+   }
+  ],
+  "display": {
+   "gui": {
+    "rotation": [
+     15.0,
+     -20.0,
+     0.0
+    ],
+    "translation": [
+     -0.0,
+     -0.0,
+     0
+    ],
+    "scale": [
+     1.4141,
+     1.4141,
+     1.4141
+    ]
+   },
+   "ground": {
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "translation": [
+     0,
+     2,
+     0
+    ],
+    "scale": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "fixed": {
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "translation": [
+     0,
+     0,
+     -0.5
+    ],
+    "scale": [
+     1.2,
+     1.2,
+     1.2
+    ]
+   },
+   "thirdperson_righthand": {
+    "rotation": [
+     -20.72,
+     -35.4,
+     -29.84
+    ],
+    "translation": [
+     0.81,
+     -0.17,
+     -0.07
+    ],
+    "scale": [
+     0.55,
+     0.55,
+     0.55
+    ]
+   },
+   "thirdperson_lefthand": {
+    "rotation": [
+     -20.72,
+     -35.4,
+     -29.84
+    ],
+    "translation": [
+     0.81,
+     -0.17,
+     -0.07
+    ],
+    "scale": [
+     0.55,
+     0.55,
+     0.55
+    ]
+   },
+   "firstperson_righthand": {
+    "rotation": [
+     0,
+     -20,
+     -5
+    ],
+    "translation": [
+     0.5,
+     3.5,
+     -2
+    ],
+    "scale": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "firstperson_lefthand": {
+    "rotation": [
+     0,
+     20,
+     5
+    ],
+    "translation": [
+     0.5,
+     3.5,
+     -2
+    ],
+    "scale": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "head": {
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "translation": [
+     0,
+     6,
+     0
+    ],
+    "scale": [
+     0.8,
+     0.8,
+     0.8
+    ]
+   }
+  }
+ },
+ "perspectives": {
+  "gui": {
+   "parent": "cinebloco:item/icone/mp3_preto"
+  }
+ },
+ "textures": {
+  "particle": "cinebloco:item/mp3_preto"
+ }
+}

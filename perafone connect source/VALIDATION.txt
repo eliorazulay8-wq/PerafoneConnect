@@ -1,0 +1,21 @@
+neo.25: Java 21 incremental compile passed for AiApi, LocalAiSettings, PeraAiConfigScreen, PeraAiConfigRegistration, StoreClient, PeraOsAi, PeraOsLaptopScreen; prior PerafoneNativeApps client setup worker patched narrowly to register the NeoForge IConfigScreenFactory extension, source matches. Missing Dist.CLIENT annotation marker warnings only. AiApiTest and PeraOsAiTest passed request schema, synthetic responses, fake key in-memory/persistence/load/remove, no key in request body, validated .peraos creation, no overwrite and error/incomplete rejection. PeraOsPackageTest and PeraOsUpdateTest passed. No actual paid API request/real key, full clean Gradle, live Minecraft/Mods config screen or actual multiplayer installation tested. Key persistence is explicit opt-in plaintext; never send local key to Minecraft server.
+
+Connected update build attempt:
+Downloading https://services.gradle.org/distributions/gradle-8.12.1-bin.zip
+
+Exception in thread "main" java.net.SocketException: Network is unreachable
+	at java.base/sun.nio.ch.Net.connect0(Native Method)
+	at java.base/sun.nio.ch.Net.connect(Net.java:601)
+	at java.base/sun.nio.ch.Net.connect(Net.java:590)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:583)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+
+Live-video alpha build attempt:
+Downloading https://services.gradle.org/distributions/gradle-8.12.1-bin.zip
+
+Exception in thread "main" java.net.SocketException: Network is unreachable
+	at java.base/sun.nio.ch.Net.connect0(Native Method)
+	at java.base/sun.nio.ch.Net.connect(Net.java:601)
+	at java.base/sun.nio.ch.Net.connect(Net.java:590)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:583)
+	at java.base/java.net.Socket.connect(Socket.java:751)

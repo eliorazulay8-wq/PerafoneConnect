@@ -1,0 +1,83 @@
+{
+  "credit": "CineBloco: tools/gerar_moderna.py (as partes da 1ª pessoa: um botão)",
+  "render_type": "minecraft:cutout",
+  "texture_size": [
+    256,
+    256
+  ],
+  "textures": {
+    "0": "cinebloco:item/tablet",
+    "particle": "cinebloco:item/tablet"
+  },
+  "elements": [
+    {
+      "name": "botao_vol",
+      "from": [
+        1.375,
+        9.5,
+        7.875
+      ],
+      "to": [
+        1.5,
+        11.5,
+        8.125
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            15.1875,
+            2.5,
+            15.25,
+            2.5625
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            15.25,
+            2.5,
+            15.3125,
+            2.5625
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            15.9375,
+            1.5,
+            16.0,
+            2.0
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            15.9375,
+            2.0,
+            16.0,
+            2.5
+          ],
+          "texture": "#0"
+        },
+        "north": {
+          "uv": [
+            13.0625,
+            2.375,
+            13.125,
+            2.875
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            13.125,
+            2.375,
+            13.1875,
+            2.875
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ]
+}

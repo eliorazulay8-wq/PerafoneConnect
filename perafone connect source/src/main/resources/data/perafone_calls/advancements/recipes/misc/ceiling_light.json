@@ -1,0 +1,1 @@
+{"parent":"minecraft:recipes/root","rewards":{"recipes":["perafone_calls:ceiling_light"]},"criteria":{"has_glowstone":{"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":["minecraft:glowstone"]}]}}}}

@@ -1,0 +1,16 @@
+app Tap Trainer
+color #264F70
+script
+var score = 0
+on draw
+  text 5,5,"Score: " + score,"#FFFFFF"
+  rect 45,75,50,40,"#00BB88"
+  text 55,90,"TAP","#FFFFFF"
+end
+on tap
+  if touch_x >= 45 and touch_x < 95
+    if touch_y >= 75 and touch_y < 115
+      set score = score + 1
+    end
+  end
+end

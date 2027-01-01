@@ -1,0 +1,850 @@
+{
+  "perapod.tique": {
+    "sounds": [
+      {
+        "name": "cinebloco:perapod/tique",
+        "volume": 0.4
+      }
+    ]
+  },
+  "perapod.clique": {
+    "sounds": [
+      {
+        "name": "cinebloco:perapod/clique",
+        "volume": 0.5
+      }
+    ]
+  },
+  "controle.tecla": {
+    "sounds": [
+      {
+        "name": "cinebloco:controle/tecla",
+        "volume": 0.6
+      }
+    ]
+  },
+  "fita.vhs_entra": {
+    "sounds": [
+      {
+        "name": "cinebloco:fita/vhs_entra",
+        "attenuation_distance": 16
+      }
+    ],
+    "subtitle": "cinebloco.som.fita.vhs_entra"
+  },
+  "fita.vhs_sai": {
+    "sounds": [
+      {
+        "name": "cinebloco:fita/vhs_sai",
+        "attenuation_distance": 16
+      }
+    ],
+    "subtitle": "cinebloco.som.fita.vhs_sai"
+  },
+  "fita.k7_entra": {
+    "sounds": [
+      {
+        "name": "cinebloco:fita/k7_entra",
+        "attenuation_distance": 16
+      }
+    ],
+    "subtitle": "cinebloco.som.fita.k7_entra"
+  },
+  "fita.k7_sai": {
+    "sounds": [
+      {
+        "name": "cinebloco:fita/k7_sai",
+        "attenuation_distance": 16
+      }
+    ],
+    "subtitle": "cinebloco.som.fita.k7_sai"
+  },
+  "h.tv_crt.inspecionar": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/tv_crt/inspecionar_1",
+        "attenuation_distance": 14
+      },
+      {
+        "name": "cinebloco:h/tv_crt/inspecionar_2",
+        "attenuation_distance": 14
+      }
+    ],
+    "subtitle": "cinebloco.som.h.tv_crt.inspecionar"
+  },
+  "h.tv_crt.inspecionar2": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/tv_crt/inspecionar2_1",
+        "attenuation_distance": 14
+      },
+      {
+        "name": "cinebloco:h/tv_crt/inspecionar2_2",
+        "attenuation_distance": 14
+      }
+    ],
+    "subtitle": "cinebloco.som.h.tv_crt.inspecionar2"
+  },
+  "h.perafone.inspecionar": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/perafone/inspecionar_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/perafone/inspecionar_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.perafone.inspecionar"
+  },
+  "h.perafone.inspecionar2": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/perafone/inspecionar2_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/perafone/inspecionar2_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.perafone.inspecionar2"
+  },
+  "h.pera_pod.inspecionar": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/pera_pod/inspecionar_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/pera_pod/inspecionar_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.pera_pod.inspecionar"
+  },
+  "h.pera_pod.inspecionar2": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/pera_pod/inspecionar2_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/pera_pod/inspecionar2_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.pera_pod.inspecionar2"
+  },
+  "h.controle.inspecionar": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/controle/inspecionar_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/controle/inspecionar_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.controle.inspecionar"
+  },
+  "h.controle.inspecionar2": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/controle/inspecionar2_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/controle/inspecionar2_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.controle.inspecionar2"
+  },
+  "h.fita_vhs.inspecionar": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/fita_vhs/inspecionar_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/fita_vhs/inspecionar_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.fita_vhs.inspecionar"
+  },
+  "h.fita_vhs.inspecionar2": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/fita_vhs/inspecionar2_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/fita_vhs/inspecionar2_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.fita_vhs.inspecionar2"
+  },
+  "h.fita_cassete.inspecionar": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/fita_cassete/inspecionar_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/fita_cassete/inspecionar_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.fita_cassete.inspecionar"
+  },
+  "h.fita_cassete.inspecionar2": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/fita_cassete/inspecionar2_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/fita_cassete/inspecionar2_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.fita_cassete.inspecionar2"
+  },
+  "h.pendrive.inspecionar": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/pendrive/inspecionar_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/pendrive/inspecionar_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.pendrive.inspecionar"
+  },
+  "h.pendrive.inspecionar2": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/pendrive/inspecionar2_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/pendrive/inspecionar2_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.pendrive.inspecionar2"
+  },
+  "h.tablet.inspecionar": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/tablet/inspecionar_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/tablet/inspecionar_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.tablet.inspecionar"
+  },
+  "h.tablet.inspecionar2": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/tablet/inspecionar2_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/tablet/inspecionar2_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.tablet.inspecionar2"
+  },
+  "h.tv.inspecionar": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/tv/inspecionar_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/tv/inspecionar_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.tv.inspecionar"
+  },
+  "h.tv.inspecionar2": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/tv/inspecionar2_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/tv/inspecionar2_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.tv.inspecionar2"
+  },
+  "h.telao.inspecionar": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/telao/inspecionar_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/telao/inspecionar_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.telao.inspecionar"
+  },
+  "h.telao.inspecionar2": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/telao/inspecionar2_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/telao/inspecionar2_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.telao.inspecionar2"
+  },
+  "h.monitor.inspecionar": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/monitor/inspecionar_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/monitor/inspecionar_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.monitor.inspecionar"
+  },
+  "h.monitor.inspecionar2": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/monitor/inspecionar2_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/monitor/inspecionar2_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.monitor.inspecionar2"
+  },
+  "h.monitor_preto.inspecionar": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/monitor_preto/inspecionar_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/monitor_preto/inspecionar_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.monitor_preto.inspecionar"
+  },
+  "h.monitor_preto.inspecionar2": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/monitor_preto/inspecionar2_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/monitor_preto/inspecionar2_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.monitor_preto.inspecionar2"
+  },
+  "h.projetor.inspecionar": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/projetor/inspecionar_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/projetor/inspecionar_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.projetor.inspecionar"
+  },
+  "h.projetor.inspecionar2": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/projetor/inspecionar2_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/projetor/inspecionar2_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.projetor.inspecionar2"
+  },
+  "h.quadro.inspecionar": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/quadro/inspecionar_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/quadro/inspecionar_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.quadro.inspecionar"
+  },
+  "h.quadro.inspecionar2": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/quadro/inspecionar2_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/quadro/inspecionar2_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.quadro.inspecionar2"
+  },
+  "h.radio.inspecionar": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/radio/inspecionar_1",
+        "attenuation_distance": 14
+      },
+      {
+        "name": "cinebloco:h/radio/inspecionar_2",
+        "attenuation_distance": 14
+      }
+    ],
+    "subtitle": "cinebloco.som.h.radio.inspecionar"
+  },
+  "h.radio.inspecionar2": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/radio/inspecionar2_1",
+        "attenuation_distance": 14
+      },
+      {
+        "name": "cinebloco:h/radio/inspecionar2_2",
+        "attenuation_distance": 14
+      }
+    ],
+    "subtitle": "cinebloco.som.h.radio.inspecionar2"
+  },
+  "h.caixa_som.inspecionar": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/caixa_som/inspecionar_1",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "cinebloco:h/caixa_som/inspecionar_2",
+        "attenuation_distance": 16
+      }
+    ],
+    "subtitle": "cinebloco.som.h.caixa_som.inspecionar"
+  },
+  "h.caixa_som.inspecionar2": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/caixa_som/inspecionar2_1",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "cinebloco:h/caixa_som/inspecionar2_2",
+        "attenuation_distance": 16
+      }
+    ],
+    "subtitle": "cinebloco.som.h.caixa_som.inspecionar2"
+  },
+  "h.suporte.inspecionar": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/suporte/inspecionar_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/suporte/inspecionar_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.suporte.inspecionar"
+  },
+  "h.suporte.inspecionar2": {
+    "sounds": [
+      {
+        "name": "cinebloco:h/suporte/inspecionar2_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:h/suporte/inspecionar2_2",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.h.suporte.inspecionar2"
+  },
+  "aparelho.radio_tocar": {
+    "sounds": [
+      {
+        "name": "cinebloco:aparelho/radio_tocar",
+        "attenuation_distance": 12
+      }
+    ],
+    "subtitle": "cinebloco.som.aparelho.radio_tocar"
+  },
+  "aparelho.radio_parar": {
+    "sounds": [
+      {
+        "name": "cinebloco:aparelho/radio_parar_1",
+        "attenuation_distance": 12
+      },
+      {
+        "name": "cinebloco:aparelho/radio_parar_2",
+        "attenuation_distance": 12
+      },
+      {
+        "name": "cinebloco:aparelho/radio_parar_3",
+        "attenuation_distance": 12
+      }
+    ],
+    "subtitle": "cinebloco.som.aparelho.radio_parar"
+  },
+  "aparelho.radio_voltar": {
+    "sounds": [
+      {
+        "name": "cinebloco:aparelho/radio_voltar",
+        "attenuation_distance": 12
+      }
+    ],
+    "subtitle": "cinebloco.som.aparelho.radio_voltar"
+  },
+  "aparelho.radio_avancar": {
+    "sounds": [
+      {
+        "name": "cinebloco:aparelho/radio_avancar",
+        "attenuation_distance": 12
+      }
+    ],
+    "subtitle": "cinebloco.som.aparelho.radio_avancar"
+  },
+  "aparelho.radio_ejetar": {
+    "sounds": [
+      {
+        "name": "cinebloco:aparelho/radio_ejetar",
+        "attenuation_distance": 12
+      }
+    ],
+    "subtitle": "cinebloco.som.aparelho.radio_ejetar"
+  },
+  "aparelho.radio_volume": {
+    "sounds": [
+      {
+        "name": "cinebloco:aparelho/radio_volume_1",
+        "attenuation_distance": 8
+      },
+      {
+        "name": "cinebloco:aparelho/radio_volume_2",
+        "attenuation_distance": 8
+      },
+      {
+        "name": "cinebloco:aparelho/radio_volume_3",
+        "attenuation_distance": 8
+      }
+    ],
+    "subtitle": "cinebloco.som.aparelho.radio_volume"
+  },
+  "aparelho.radio_sintonia": {
+    "sounds": [
+      {
+        "name": "cinebloco:aparelho/radio_sintonia_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:aparelho/radio_sintonia_2",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:aparelho/radio_sintonia_3",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.aparelho.radio_sintonia"
+  },
+  "aparelho.tv_dial": {
+    "sounds": [
+      {
+        "name": "cinebloco:aparelho/tv_dial_1",
+        "attenuation_distance": 12
+      },
+      {
+        "name": "cinebloco:aparelho/tv_dial_2",
+        "attenuation_distance": 12
+      },
+      {
+        "name": "cinebloco:aparelho/tv_dial_3",
+        "attenuation_distance": 12
+      }
+    ],
+    "subtitle": "cinebloco.som.aparelho.tv_dial"
+  },
+  "aparelho.tv_volume": {
+    "sounds": [
+      {
+        "name": "cinebloco:aparelho/tv_volume_1",
+        "attenuation_distance": 8
+      },
+      {
+        "name": "cinebloco:aparelho/tv_volume_2",
+        "attenuation_distance": 8
+      },
+      {
+        "name": "cinebloco:aparelho/tv_volume_3",
+        "attenuation_distance": 8
+      }
+    ],
+    "subtitle": "cinebloco.som.aparelho.tv_volume"
+  },
+  "aparelho.vcr_tecla": {
+    "sounds": [
+      {
+        "name": "cinebloco:aparelho/vcr_tecla_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:aparelho/vcr_tecla_2",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "cinebloco:aparelho/vcr_tecla_3",
+        "attenuation_distance": 10
+      }
+    ],
+    "subtitle": "cinebloco.som.aparelho.vcr_tecla"
+  },
+  "aparelho.pc_mouse": {
+    "sounds": [
+      {
+        "name": "cinebloco:aparelho/pc_mouse_1",
+        "attenuation_distance": 6
+      },
+      {
+        "name": "cinebloco:aparelho/pc_mouse_2",
+        "attenuation_distance": 6
+      },
+      {
+        "name": "cinebloco:aparelho/pc_mouse_3",
+        "attenuation_distance": 6
+      }
+    ],
+    "subtitle": "cinebloco.som.aparelho.pc_mouse"
+  },
+  "aparelho.pc_tecla": {
+    "sounds": [
+      {
+        "name": "cinebloco:aparelho/pc_tecla_1",
+        "attenuation_distance": 6
+      },
+      {
+        "name": "cinebloco:aparelho/pc_tecla_2",
+        "attenuation_distance": 6
+      },
+      {
+        "name": "cinebloco:aparelho/pc_tecla_3",
+        "attenuation_distance": 6
+      },
+      {
+        "name": "cinebloco:aparelho/pc_tecla_4",
+        "attenuation_distance": 6
+      },
+      {
+        "name": "cinebloco:aparelho/pc_tecla_5",
+        "attenuation_distance": 6
+      },
+      {
+        "name": "cinebloco:aparelho/pc_tecla_6",
+        "attenuation_distance": 6
+      }
+    ],
+    "subtitle": "cinebloco.som.aparelho.pc_tecla"
+  },
+  "bloco.tela_quebra": {
+    "sounds": [
+      "cinebloco:bloco/tela_quebra_1",
+      "cinebloco:bloco/tela_quebra_2",
+      "cinebloco:bloco/tela_quebra_3"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "bloco.tela_bate": {
+    "sounds": [
+      "cinebloco:bloco/tela_bate_1",
+      "cinebloco:bloco/tela_bate_2",
+      "cinebloco:bloco/tela_bate_3"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "bloco.tela_poe": {
+    "sounds": [
+      "cinebloco:bloco/tela_poe_1",
+      "cinebloco:bloco/tela_poe_2"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "bloco.tubo_quebra": {
+    "sounds": [
+      "cinebloco:bloco/tubo_quebra_1",
+      "cinebloco:bloco/tubo_quebra_2",
+      "cinebloco:bloco/tubo_quebra_3"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "bloco.tubo_bate": {
+    "sounds": [
+      "cinebloco:bloco/tubo_bate_1",
+      "cinebloco:bloco/tubo_bate_2",
+      "cinebloco:bloco/tubo_bate_3"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "bloco.tubo_poe": {
+    "sounds": [
+      "cinebloco:bloco/tubo_poe_1",
+      "cinebloco:bloco/tubo_poe_2"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "bloco.radio_quebra": {
+    "sounds": [
+      "cinebloco:bloco/radio_quebra_1",
+      "cinebloco:bloco/radio_quebra_2",
+      "cinebloco:bloco/radio_quebra_3"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "bloco.radio_bate": {
+    "sounds": [
+      "cinebloco:bloco/radio_bate_1",
+      "cinebloco:bloco/radio_bate_2",
+      "cinebloco:bloco/radio_bate_3"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "bloco.radio_poe": {
+    "sounds": [
+      "cinebloco:bloco/radio_poe_1",
+      "cinebloco:bloco/radio_poe_2"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "bloco.caixa_quebra": {
+    "sounds": [
+      "cinebloco:bloco/caixa_quebra_1",
+      "cinebloco:bloco/caixa_quebra_2",
+      "cinebloco:bloco/caixa_quebra_3"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "bloco.caixa_bate": {
+    "sounds": [
+      "cinebloco:bloco/caixa_bate_1",
+      "cinebloco:bloco/caixa_bate_2",
+      "cinebloco:bloco/caixa_bate_3"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "bloco.caixa_poe": {
+    "sounds": [
+      "cinebloco:bloco/caixa_poe_1",
+      "cinebloco:bloco/caixa_poe_2"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "bloco.projetor_quebra": {
+    "sounds": [
+      "cinebloco:bloco/projetor_quebra_1",
+      "cinebloco:bloco/projetor_quebra_2",
+      "cinebloco:bloco/projetor_quebra_3"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "bloco.projetor_bate": {
+    "sounds": [
+      "cinebloco:bloco/projetor_bate_1",
+      "cinebloco:bloco/projetor_bate_2",
+      "cinebloco:bloco/projetor_bate_3"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "bloco.projetor_poe": {
+    "sounds": [
+      "cinebloco:bloco/projetor_poe_1",
+      "cinebloco:bloco/projetor_poe_2"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "bloco.suporte_quebra": {
+    "sounds": [
+      "cinebloco:bloco/suporte_quebra_1",
+      "cinebloco:bloco/suporte_quebra_2",
+      "cinebloco:bloco/suporte_quebra_3"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "bloco.suporte_bate": {
+    "sounds": [
+      "cinebloco:bloco/suporte_bate_1",
+      "cinebloco:bloco/suporte_bate_2",
+      "cinebloco:bloco/suporte_bate_3"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "bloco.suporte_poe": {
+    "sounds": [
+      "cinebloco:bloco/suporte_poe_1",
+      "cinebloco:bloco/suporte_poe_2"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "bloco.plastico_passo": {
+    "sounds": [
+      "cinebloco:bloco/plastico_passo_1",
+      "cinebloco:bloco/plastico_passo_2",
+      "cinebloco:bloco/plastico_passo_3"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "bloco.madeira_passo": {
+    "sounds": [
+      "cinebloco:bloco/madeira_passo_1",
+      "cinebloco:bloco/madeira_passo_2",
+      "cinebloco:bloco/madeira_passo_3"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "bloco.metal_passo": {
+    "sounds": [
+      "cinebloco:bloco/metal_passo_1",
+      "cinebloco:bloco/metal_passo_2",
+      "cinebloco:bloco/metal_passo_3"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  }
+}

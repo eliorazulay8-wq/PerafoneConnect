@@ -1,0 +1,77 @@
+app Sky Runner
+color #233652
+script
+var px = 60
+var py = 160
+var ex = 60
+var ey = 25
+var speed = 3
+var score = 0
+var hp = 3
+var best = 0
+function spawn()
+  set ex = random(0,120)
+  set ey = 25
+end
+function restart()
+  set px = 60
+  set score = 0
+  set hp = 3
+  set speed = 3
+  call spawn()
+end
+on start
+  call restart()
+end
+on tick
+  if hp > 0
+    set ey = ey + speed
+    if ex < px+20 and ex+20 > px
+      if ey < py+20 and ey+20 > py
+        set hp = hp - 1
+        call spawn()
+      end
+    end
+    if ey >= 200
+      set score = score + 1
+      set best = max(best,score)
+      set speed = min(12,3+score/3)
+      call spawn()
+    end
+  end
+end
+on draw
+  rect 0,0,140,200,"#17283B"
+  text 4,3,"Score: "+score,"#FFFFFF"
+  text 4,13,"HP: "+hp+" Best: "+best,"#FFFFFF"
+  if hp > 0
+    rect px,py,20,20,"#69D5AB"
+    rect ex,ey,20,20,"#E98663"
+    text 10,188,"Tap or use arrows","#FFFFFF"
+  else
+    text 35,80,"GAME OVER","#FF9966"
+    rect 25,100,90,27,"#34556C"
+    text 42,110,"PLAY AGAIN","#FFFFFF"
+  end
+end
+on tap
+  if hp > 0
+    set px = clamp(touch_x-10,0,120)
+  else
+    if touch_y >= 100 and touch_y < 127
+      if touch_x >= 25 and touch_x < 115
+        call restart()
+      end
+    end
+  end
+end
+on key
+  if hp > 0
+    if key == 263 or key == 65
+      set px = max(0,px-12)
+    end
+    if key == 262 or key == 68
+      set px = min(120,px+12)
+    end
+  end
+end

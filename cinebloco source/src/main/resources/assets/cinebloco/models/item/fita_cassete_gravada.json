@@ -1,0 +1,383 @@
+{
+ "loader": "forge:separate_transforms",
+ "gui_light": "front",
+ "base": {
+  "credit": "CineBloco: tools/gerar_moderna.py (desenho em tools/modelos/fitas.py)",
+  "render_type": "minecraft:cutout",
+  "texture_size": [
+   128,
+   128
+  ],
+  "textures": {
+   "0": "cinebloco:item/fita_cassete_gravada",
+   "particle": "cinebloco:item/fita_cassete_gravada"
+  },
+  "elements": [
+   {
+    "name": "corpo",
+    "from": [
+     3.0,
+     4.9,
+     7.4
+    ],
+    "to": [
+     13.0,
+     11.1,
+     8.6
+    ],
+    "faces": {
+     "up": {
+      "uv": [
+       9.75,
+       8.5,
+       14.75,
+       9.125
+      ],
+      "texture": "#0"
+     },
+     "down": {
+      "uv": [
+       0.0,
+       8.75,
+       5.0,
+       9.375
+      ],
+      "texture": "#0"
+     },
+     "east": {
+      "uv": [
+       14.25,
+       0.0,
+       14.875,
+       3.125
+      ],
+      "texture": "#0"
+     },
+     "west": {
+      "uv": [
+       14.875,
+       0.0,
+       15.5,
+       3.125
+      ],
+      "texture": "#0"
+     },
+     "north": {
+      "uv": [
+       9.25,
+       0.0,
+       14.25,
+       3.125
+      ],
+      "texture": "#0"
+     },
+     "south": {
+      "uv": [
+       9.25,
+       3.125,
+       14.25,
+       6.25
+      ],
+      "texture": "#0"
+     }
+    }
+   },
+   {
+    "name": "cabeca_a",
+    "from": [
+     4.6,
+     4.9,
+     8.6
+    ],
+    "to": [
+     11.4,
+     6.05,
+     8.75
+    ],
+    "faces": {
+     "up": {
+      "uv": [
+       0.0,
+       9.375,
+       6.75,
+       9.5
+      ],
+      "texture": "#0"
+     },
+     "east": {
+      "uv": [
+       9.25,
+       8.5,
+       9.375,
+       9.625
+      ],
+      "texture": "#0"
+     },
+     "west": {
+      "uv": [
+       9.375,
+       8.5,
+       9.5,
+       9.625
+      ],
+      "texture": "#0"
+     },
+     "south": {
+      "uv": [
+       9.25,
+       6.25,
+       16.0,
+       7.375
+      ],
+      "texture": "#0"
+     }
+    }
+   },
+   {
+    "name": "cabeca_b",
+    "from": [
+     4.6,
+     4.9,
+     7.25
+    ],
+    "to": [
+     11.4,
+     6.05,
+     7.4
+    ],
+    "faces": {
+     "up": {
+      "uv": [
+       0.0,
+       9.5,
+       6.75,
+       9.625
+      ],
+      "texture": "#0"
+     },
+     "east": {
+      "uv": [
+       9.5,
+       8.5,
+       9.625,
+       9.625
+      ],
+      "texture": "#0"
+     },
+     "west": {
+      "uv": [
+       9.625,
+       8.5,
+       9.75,
+       9.625
+      ],
+      "texture": "#0"
+     },
+     "north": {
+      "uv": [
+       9.25,
+       7.375,
+       16.0,
+       8.5
+      ],
+      "texture": "#0"
+     }
+    }
+   },
+   {
+    "name": "etiqueta_a",
+    "from": [
+     3.4,
+     6.35,
+     8.62
+    ],
+    "to": [
+     12.6,
+     10.75,
+     8.62
+    ],
+    "faces": {
+     "south": {
+      "uv": [
+       0.0,
+       0.0,
+       9.25,
+       4.375
+      ],
+      "texture": "#0"
+     }
+    }
+   },
+   {
+    "name": "etiqueta_b",
+    "from": [
+     3.4,
+     6.35,
+     7.380000000000001
+    ],
+    "to": [
+     12.6,
+     10.75,
+     7.380000000000001
+    ],
+    "faces": {
+     "north": {
+      "uv": [
+       0.0,
+       4.375,
+       9.25,
+       8.75
+      ],
+      "texture": "#0"
+     }
+    }
+   }
+  ],
+  "display": {
+   "gui": {
+    "rotation": [
+     15.0,
+     -20.0,
+     0.0
+    ],
+    "translation": [
+     -0.0,
+     -0.0,
+     0
+    ],
+    "scale": [
+     1.5009,
+     1.5009,
+     1.5009
+    ]
+   },
+   "ground": {
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "translation": [
+     0,
+     2,
+     0
+    ],
+    "scale": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "fixed": {
+    "rotation": [
+     0,
+     180,
+     0
+    ],
+    "translation": [
+     0,
+     0,
+     -0.5
+    ],
+    "scale": [
+     1.2,
+     1.2,
+     1.2
+    ]
+   },
+   "thirdperson_righthand": {
+    "rotation": [
+     -1.4,
+     -21.36,
+     -23.02
+    ],
+    "translation": [
+     0.0,
+     -2.0,
+     0.0
+    ],
+    "scale": [
+     0.45,
+     0.45,
+     0.45
+    ]
+   },
+   "thirdperson_lefthand": {
+    "rotation": [
+     -1.4,
+     -21.36,
+     -23.02
+    ],
+    "translation": [
+     0.0,
+     -2.0,
+     0.0
+    ],
+    "scale": [
+     0.45,
+     0.45,
+     0.45
+    ]
+   },
+   "firstperson_righthand": {
+    "rotation": [
+     0,
+     -20,
+     -5
+    ],
+    "translation": [
+     0.5,
+     3.5,
+     -2
+    ],
+    "scale": [
+     0.42,
+     0.42,
+     0.42
+    ]
+   },
+   "firstperson_lefthand": {
+    "rotation": [
+     0,
+     20,
+     5
+    ],
+    "translation": [
+     0.5,
+     3.5,
+     -2
+    ],
+    "scale": [
+     0.42,
+     0.42,
+     0.42
+    ]
+   },
+   "head": {
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "translation": [
+     0,
+     6,
+     0
+    ],
+    "scale": [
+     0.8,
+     0.8,
+     0.8
+    ]
+   }
+  }
+ },
+ "perspectives": {
+  "gui": {
+   "parent": "cinebloco:item/icone/fita_cassete_gravada"
+  }
+ },
+ "textures": {
+  "particle": "cinebloco:item/fita_cassete_gravada"
+ }
+}

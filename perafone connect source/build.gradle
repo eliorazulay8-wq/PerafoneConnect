@@ -1,0 +1,45 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.107'
+}
+version = '1.12.0-neo.7-camera-startup-fix'
+group = 'com.perafone.calls'
+base.archivesName = 'PerafoneConnect-1.21.1-NeoForge'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge {
+    version = '21.1.209'
+    runs {
+        client { client() }
+        server { server(); programArgument '--nogui' }
+    }
+    mods { perafone_calls { sourceSet sourceSets.main } }
+}
+repositories {
+    mavenCentral()
+    maven { url = 'https://maven.maxhenkel.de/repository/public' }
+    maven { url = 'https://cursemaven.com' }
+    maven { url = 'https://api.modrinth.com/maven' }
+}
+dependencies {
+    compileOnly 'de.maxhenkel.voicechat:voicechat-api:2.6.0'
+    if (providers.gradleProperty('cineblocoJar').isPresent()) {
+        implementation files(providers.gradleProperty('cineblocoJar').get())
+    } else {
+        implementation 'curse.maven:cinebloco-1746013:9204636'
+    }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+// Rinku's NeoForge distribution nests its mod/API jar. Extract only for compiling, never embed it.
+configurations { rinkuArchive { transitive = false } }
+dependencies { rinkuArchive 'maven.modrinth:bQhBuv7x:JOrwMXrE' }
+def extractRinkuApi = tasks.register('extractRinkuApi', Copy) {
+    from({ zipTree(configurations.rinkuArchive.singleFile) }) {
+        include 'META-INF/jarjar/*-mod.jar'
+        eachFile { path = 'rinku-api.jar' }
+        includeEmptyDirs = false
+    }
+    into layout.buildDirectory.dir('rinku-api')
+}
+dependencies { compileOnly files(layout.buildDirectory.file('rinku-api/rinku-api.jar')).builtBy(extractRinkuApi) }
+tasks.named('compileJava') { dependsOn extractRinkuApi }

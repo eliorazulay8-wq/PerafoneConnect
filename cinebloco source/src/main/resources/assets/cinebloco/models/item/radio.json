@@ -1,0 +1,148 @@
+{
+ "loader": "forge:separate_transforms",
+ "gui_light": "front",
+ "base": {
+  "parent": "cinebloco:block/radio_inteiro",
+  "display": {
+   "gui": {
+    "rotation": [
+     12.0,
+     160.0,
+     0.0
+    ],
+    "translation": [
+     0.04,
+     3.259,
+     0
+    ],
+    "scale": [
+     0.9416,
+     0.9416,
+     0.9416
+    ]
+   },
+   "firstperson_righthand": {
+    "rotation": [
+     -8,
+     160,
+     0
+    ],
+    "translation": [
+     -1.182,
+     4.038,
+     -1.252
+    ],
+    "scale": [
+     0.42,
+     0.42,
+     0.42
+    ]
+   },
+   "thirdperson_righthand": {
+    "rotation": [
+     62.0,
+     -8.0,
+     -0.0
+    ],
+    "translation": [
+     0.0,
+     -0.4,
+     3.0
+    ],
+    "scale": [
+     0.42,
+     0.42,
+     0.42
+    ]
+   },
+   "ground": {
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "translation": [
+     0.0,
+     4.39,
+     0.05
+    ],
+    "scale": [
+     0.4,
+     0.4,
+     0.4
+    ]
+   },
+   "fixed": {
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "translation": [
+     0.0,
+     3.127,
+     0.113
+    ],
+    "scale": [
+     0.9,
+     0.9,
+     0.9
+    ]
+   },
+   "firstperson_lefthand": {
+    "rotation": [
+     -8,
+     160,
+     0
+    ],
+    "translation": [
+     -1.182,
+     4.038,
+     -1.252
+    ],
+    "scale": [
+     0.42,
+     0.42,
+     0.42
+    ]
+   },
+   "thirdperson_lefthand": {
+    "rotation": [
+     62.0,
+     -8.0,
+     -0.0
+    ],
+    "translation": [
+     0.0,
+     -0.4,
+     3.0
+    ],
+    "scale": [
+     0.42,
+     0.42,
+     0.42
+    ]
+   }
+  },
+  "textures": {
+   "0": "cinebloco:item/mao/radio_apagado",
+   "particle": "cinebloco:block/radio_madeira"
+  }
+ },
+ "perspectives": {
+  "gui": {
+   "parent": "cinebloco:item/icone/radio"
+  }
+ },
+ "textures": {
+  "particle": "cinebloco:block/radio_madeira"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "cinebloco:aceso": 1
+   },
+   "model": "cinebloco:item/radio_aceso"
+  }
+ ]
+}

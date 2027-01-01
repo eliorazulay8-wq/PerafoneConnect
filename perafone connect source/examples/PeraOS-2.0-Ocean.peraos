@@ -1,0 +1,7 @@
+{
+  "format": "peraos-1",
+  "version": "2.0",
+  "notes": "PeraOS 2.0 brings the Ocean accent theme and Pera Quick Tools, a counter and help panel. Import this release on the PeraOS Update Laptop and publish to your server. Players can install it without restarting Minecraft.",
+  "accent": 2653033,
+  "script": "app Pera Quick Tools\ncolor #287B69\ntext Count tasks or items.\ntext Your counter resets when reopened.\ncounter 0\nbutton Add one|add 1\nbutton Remove one|add -1\nbutton Clear|reset\nbutton Update help|say Open Software Update to check releases."
+}

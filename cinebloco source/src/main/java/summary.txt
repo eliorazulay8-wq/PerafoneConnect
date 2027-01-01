@@ -1,0 +1,16 @@
+Summary for /mnt/data/cinebloco-1.20.1-1.0.2-beta.jar
+Decompiled with CFR 0.152
+
+
+dev.cinebloco.block.ScreenBlockEntity
+----------------------------
+
+tickServer(boolean )
+  Unable to fully structure code
+
+
+dev.cinebloco.client.render.TuboRenderer
+----------------------------
+
+render(dev.cinebloco.block.ScreenBlockEntity com.mojang.blaze3d.vertex.PoseStack net.minecraft.client.renderer.MultiBufferSource int )
+  Unable to fully structure code

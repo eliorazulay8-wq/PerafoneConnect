@@ -1,0 +1,6 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "particle": "cinebloco:block/lasca_tv"
+  }
+}

@@ -1,0 +1,148 @@
+{
+ "loader": "forge:separate_transforms",
+ "gui_light": "front",
+ "base": {
+  "parent": "cinebloco:block/caixa_som_inteiro",
+  "display": {
+   "gui": {
+    "rotation": [
+     12.0,
+     160.0,
+     0.0
+    ],
+    "translation": [
+     -1.678,
+     -0.044,
+     0
+    ],
+    "scale": [
+     0.9345,
+     0.9345,
+     0.9345
+    ]
+   },
+   "firstperson_righthand": {
+    "rotation": [
+     -8,
+     160,
+     0
+    ],
+    "translation": [
+     -1.933,
+     3.296,
+     0.935
+    ],
+    "scale": [
+     0.42,
+     0.42,
+     0.42
+    ]
+   },
+   "thirdperson_righthand": {
+    "rotation": [
+     56.0,
+     -12.0,
+     -0.0
+    ],
+    "translation": [
+     0.0,
+     -0.1,
+     2.82
+    ],
+    "scale": [
+     0.42,
+     0.42,
+     0.42
+    ]
+   },
+   "ground": {
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "translation": [
+     0.0,
+     3.4,
+     -2.04
+    ],
+    "scale": [
+     0.4,
+     0.4,
+     0.4
+    ]
+   },
+   "fixed": {
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "translation": [
+     0.0,
+     0.9,
+     -4.59
+    ],
+    "scale": [
+     0.9,
+     0.9,
+     0.9
+    ]
+   },
+   "firstperson_lefthand": {
+    "rotation": [
+     -8,
+     160,
+     0
+    ],
+    "translation": [
+     -1.933,
+     3.296,
+     0.935
+    ],
+    "scale": [
+     0.42,
+     0.42,
+     0.42
+    ]
+   },
+   "thirdperson_lefthand": {
+    "rotation": [
+     56.0,
+     -12.0,
+     -0.0
+    ],
+    "translation": [
+     0.0,
+     -0.1,
+     2.82
+    ],
+    "scale": [
+     0.42,
+     0.42,
+     0.42
+    ]
+   }
+  },
+  "textures": {
+   "0": "cinebloco:item/mao/caixa_som_apagado",
+   "particle": "cinebloco:block/caixa_som_pera"
+  }
+ },
+ "perspectives": {
+  "gui": {
+   "parent": "cinebloco:item/icone/caixa_som"
+  }
+ },
+ "textures": {
+  "particle": "cinebloco:block/caixa_som_pera"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "cinebloco:aceso": 1
+   },
+   "model": "cinebloco:item/caixa_som_aceso"
+  }
+ ]
+}

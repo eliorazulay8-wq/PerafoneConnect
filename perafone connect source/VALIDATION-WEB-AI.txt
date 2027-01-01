@@ -1,0 +1,8 @@
+Java 21 compilation of new and modified classes: passed (existing Dist annotation dependency warnings).
+JavaScript syntax check: passed.
+PeraWebTest integration using simulated Ollama HTTP endpoint: passed.
+Checks: loopback page, JS, session path, foreign origin rejection, model list,
+chat, .peraos and .pera generation, validated saves, invalid script rejection,
+no Authorization header. No real Ollama inference or Minecraft client launch
+was performed. This is a patch build preserving the previous mod classes,
+not a fresh full Gradle build.

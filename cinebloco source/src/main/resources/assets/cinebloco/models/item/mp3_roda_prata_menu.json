@@ -1,0 +1,31 @@
+{
+  "textures": {
+    "0": "cinebloco:item/mp3_roda_prata_menu",
+    "particle": "cinebloco:item/mp3_roda_prata_menu"
+  },
+  "elements": [
+    {
+      "from": [
+        6.15,
+        4.15,
+        8.48
+      ],
+      "to": [
+        9.85,
+        7.85,
+        8.48
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            0,
+            0,
+            14.6667,
+            14.6667
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ]
+}

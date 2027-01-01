@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "active=false,facing=south": {
+      "model": "perafone_calls:block/smart_lamp_off"
+    },
+    "active=false,facing=west": {
+      "model": "perafone_calls:block/smart_lamp_off",
+      "y": 90
+    },
+    "active=false,facing=north": {
+      "model": "perafone_calls:block/smart_lamp_off",
+      "y": 180
+    },
+    "active=false,facing=east": {
+      "model": "perafone_calls:block/smart_lamp_off",
+      "y": 270
+    },
+    "active=true,facing=south": {
+      "model": "perafone_calls:block/smart_lamp_on"
+    },
+    "active=true,facing=west": {
+      "model": "perafone_calls:block/smart_lamp_on",
+      "y": 90
+    },
+    "active=true,facing=north": {
+      "model": "perafone_calls:block/smart_lamp_on",
+      "y": 180
+    },
+    "active=true,facing=east": {
+      "model": "perafone_calls:block/smart_lamp_on",
+      "y": 270
+    }
+  }
+}

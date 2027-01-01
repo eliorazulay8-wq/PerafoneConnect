@@ -1,0 +1,104 @@
+{
+  "variants": {
+    "facing=north,lit=false,teto=false": {
+      "model": "cinebloco:block/projetor"
+    },
+    "facing=north,lit=false,teto=true": {
+      "model": "cinebloco:block/projetor",
+      "x": 180,
+      "y": 180
+    },
+    "facing=north,lit=true,teto=false": {
+      "model": "cinebloco:block/projetor_aceso"
+    },
+    "facing=north,lit=true,teto=true": {
+      "model": "cinebloco:block/projetor_aceso",
+      "x": 180,
+      "y": 180
+    },
+    "facing=east,lit=false,teto=false": {
+      "model": "cinebloco:block/projetor",
+      "y": 90
+    },
+    "facing=east,lit=false,teto=true": {
+      "model": "cinebloco:block/projetor",
+      "x": 180,
+      "y": 270
+    },
+    "facing=east,lit=true,teto=false": {
+      "model": "cinebloco:block/projetor_aceso",
+      "y": 90
+    },
+    "facing=east,lit=true,teto=true": {
+      "model": "cinebloco:block/projetor_aceso",
+      "x": 180,
+      "y": 270
+    },
+    "facing=south,lit=false,teto=false": {
+      "model": "cinebloco:block/projetor",
+      "y": 180
+    },
+    "facing=south,lit=false,teto=true": {
+      "model": "cinebloco:block/projetor",
+      "x": 180
+    },
+    "facing=south,lit=true,teto=false": {
+      "model": "cinebloco:block/projetor_aceso",
+      "y": 180
+    },
+    "facing=south,lit=true,teto=true": {
+      "model": "cinebloco:block/projetor_aceso",
+      "x": 180
+    },
+    "facing=west,lit=false,teto=false": {
+      "model": "cinebloco:block/projetor",
+      "y": 270
+    },
+    "facing=west,lit=false,teto=true": {
+      "model": "cinebloco:block/projetor",
+      "x": 180,
+      "y": 90
+    },
+    "facing=west,lit=true,teto=false": {
+      "model": "cinebloco:block/projetor_aceso",
+      "y": 270
+    },
+    "facing=west,lit=true,teto=true": {
+      "model": "cinebloco:block/projetor_aceso",
+      "x": 180,
+      "y": 90
+    },
+    "facing=up,lit=false,teto=false": {
+      "model": "cinebloco:block/projetor",
+      "x": 270
+    },
+    "facing=up,lit=false,teto=true": {
+      "model": "cinebloco:block/projetor",
+      "x": 270
+    },
+    "facing=up,lit=true,teto=false": {
+      "model": "cinebloco:block/projetor_aceso",
+      "x": 270
+    },
+    "facing=up,lit=true,teto=true": {
+      "model": "cinebloco:block/projetor_aceso",
+      "x": 270
+    },
+    "facing=down,lit=false,teto=false": {
+      "model": "cinebloco:block/projetor",
+      "x": 90
+    },
+    "facing=down,lit=false,teto=true": {
+      "model": "cinebloco:block/projetor",
+      "x": 90
+    },
+    "facing=down,lit=true,teto=false": {
+      "model": "cinebloco:block/projetor_aceso",
+      "x": 90
+    },
+    "facing=down,lit=true,teto=true": {
+      "model": "cinebloco:block/projetor_aceso",
+      "x": 90
+    }
+  }
+}

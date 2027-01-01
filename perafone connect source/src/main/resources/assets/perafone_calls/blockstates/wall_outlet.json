@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"perafone_calls:block/wall_outlet"},"facing=east":{"model":"perafone_calls:block/wall_outlet","y":90},"facing=south":{"model":"perafone_calls:block/wall_outlet","y":180},"facing=west":{"model":"perafone_calls:block/wall_outlet","y":270}}}

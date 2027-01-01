@@ -1,0 +1,140 @@
+{
+ "loader": "forge:separate_transforms",
+ "gui_light": "front",
+ "base": {
+  "parent": "cinebloco:block/tv",
+  "display": {
+   "gui": {
+    "rotation": [
+     12.0,
+     160.0,
+     0.0
+    ],
+    "translation": [
+     -0.039,
+     2.802,
+     0
+    ],
+    "scale": [
+     0.9014,
+     0.9014,
+     0.9014
+    ]
+   },
+   "firstperson_righthand": {
+    "rotation": [
+     -8,
+     160,
+     0
+    ],
+    "translation": [
+     -1.215,
+     3.749,
+     -1.121
+    ],
+    "scale": [
+     0.375,
+     0.375,
+     0.375
+    ]
+   },
+   "thirdperson_righthand": {
+    "rotation": [
+     50.0,
+     -14.0,
+     -0.0
+    ],
+    "translation": [
+     0.0,
+     0.31,
+     2.76
+    ],
+    "scale": [
+     0.44,
+     0.44,
+     0.44
+    ]
+   },
+   "ground": {
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "translation": [
+     0.0,
+     4.154,
+     -0.043
+    ],
+    "scale": [
+     0.375,
+     0.375,
+     0.375
+    ]
+   },
+   "fixed": {
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "translation": [
+     0.0,
+     2.693,
+     -0.101
+    ],
+    "scale": [
+     0.875,
+     0.875,
+     0.875
+    ]
+   },
+   "firstperson_lefthand": {
+    "rotation": [
+     -8,
+     160,
+     0
+    ],
+    "translation": [
+     -1.215,
+     3.749,
+     -1.121
+    ],
+    "scale": [
+     0.375,
+     0.375,
+     0.375
+    ]
+   },
+   "thirdperson_lefthand": {
+    "rotation": [
+     50.0,
+     -14.0,
+     -0.0
+    ],
+    "translation": [
+     0.0,
+     0.31,
+     2.76
+    ],
+    "scale": [
+     0.44,
+     0.44,
+     0.44
+    ]
+   }
+  },
+  "textures": {
+   "0": "cinebloco:block/tv_pera_icone",
+   "particle": "cinebloco:block/tv_pera"
+  }
+ },
+ "perspectives": {
+  "gui": {
+   "parent": "cinebloco:item/icone/tv"
+  }
+ },
+ "textures": {
+  "particle": "cinebloco:block/tv_pera"
+ }
+}

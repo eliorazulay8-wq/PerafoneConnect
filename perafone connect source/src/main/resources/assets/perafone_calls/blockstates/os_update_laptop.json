@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "perafone_calls:block/os_update_laptop"
+    },
+    "facing=east": {
+      "model": "perafone_calls:block/os_update_laptop",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "perafone_calls:block/os_update_laptop",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "perafone_calls:block/os_update_laptop",
+      "y": 270
+    }
+  }
+}

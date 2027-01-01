@@ -1,0 +1,867 @@
+--- PAGE 1 ---
+PERASCRIPT ACADEMY
+
+Course contents
+3  Start here
+9  Simple mode
+15  Script basics
+27  Graphics and input
+39  Time and movement
+
+--- PAGE 2 ---
+PERASCRIPT ACADEMY
+
+Contents continued
+49  Timed game
+57  Game mechanics
+65  Complete game
+79  Advanced patterns
+86  Debug and publish
+98  Java Runtime
+
+--- PAGE 3 ---
+01 / Welcome
+
+Learn to design, code, test and publish games. No previous coding experience needed.
+
+Try each exercise before moving on. Use the laptop for a larger editor.
+
+--- PAGE 4 ---
+Open the editor
+
+Place a Pera Developer Laptop. Right-click, then choose Studio.
+
+On a phone, unlock it and open PeraStore > Studio.
+
+Both run the same language.
+
+--- PAGE 5 ---
+Run your code
+
+Studio: type or paste code. Press Preview. Play on the virtual phone canvas. Back returns to your code.
+
+Reset restarts the game. Save app creates a private app.
+
+--- PAGE 6 ---
+Find lesson games
+
+Press Template repeatedly until the named example appears. You can also find lesson titles in PeraStore and use Edit a copy.
+
+Change the code freely.
+
+--- PAGE 7 ---
+What is a game?
+
+A game has a goal, rules, input and feedback. Example: tap a target, score one point, move the target.
+
+Start small. Add one feature, then test it.
+
+--- PAGE 8 ---
+Two language modes
+
+Simple mode builds utility apps and built-in games.
+
+Advanced mode uses script, variables, drawing and events for your own rules.
+
+Both use .pera files.
+
+--- PAGE 9 ---
+02 / First app
+
+Try First Counter. Type the complete example on the next page or load its template.
+
+Each command is on its own line. app sets the name. color sets the header.
+
+--- PAGE 10 ---
+First Counter 1
+
+app First Counter
+color #285B64
+text Click to count.
+counter 0
+button Add|add 1
+button Remove|add -1
+button Reset|reset
+button Help|say Click Add
+
+--- PAGE 11 ---
+Simple buttons
+
+button Add|add 1
+button Reset|reset
+button Hint|say Try again
+
+Use | to separate the label and action. add -1 subtracts one.
+
+--- PAGE 12 ---
+Simple games
+
+app My Tap Game
+game tap 20
+
+Change 20 to any whole number from 5 to 60 (seconds). Other games: game memory and game dodge.
+
+--- PAGE 13 ---
+Quiz game
+
+app My Quiz
+game quiz
+question 2+2?|3|4|5|2
+
+The last number is the correct answer position (1, 2 or 3). Use 1-5 question lines.
+
+--- PAGE 14 ---
+Practice 1
+
+Create a counter with +5 and -5 buttons and reset.
+
+Then create a 30-second tap game. Preview both.
+
+Simple limit: 30 lines, 4 text lines, 5 buttons.
+
+--- PAGE 15 ---
+03 / Advanced
+
+Start every custom game with these lines:
+
+app My Game
+color #264F70
+script
+var score = 0
+
+Add at least one event.
+
+--- PAGE 16 ---
+Events
+
+on start
+  set score = 0
+end
+
+start runs once when the game starts or resets. Events begin with on and finish with end.
+
+--- PAGE 17 ---
+Event types
+
+on start: initialize
+on draw: render
+on tick: update (~10/s)
+on tap: touch or click
+on key: keyboard
+
+Define each event at most once. Missing events do nothing.
+
+--- PAGE 18 ---
+Variables
+
+var score = 0
+var hp = 3
+var title = "Ready"
+
+Declare var at top level after script, not inside an event. A variable remembers its current value.
+
+--- PAGE 19 ---
+Change a variable
+
+on tap
+  set score = score + 1
+end
+
+set changes an existing variable. The right side is evaluated first. Do not declare the same var twice.
+
+--- PAGE 20 ---
+Names and values
+
+Use letters, numbers and _ in names. Begin with a letter or _. Case matters. Integers, strings and true/false are supported.
+
+No decimals or arrays.
+
+--- PAGE 21 ---
+Arithmetic
+
++ add, - subtract
+* multiply, / divide
+% remainder
+
+7 / 2 = 3 (integer)
+7 % 2 = 1
+2 + 3 * 4 = 14
+(2 + 3) * 4 = 20
+
+--- PAGE 22 ---
+Strings
+
+var label = "Score: "
+
+"Score: " + 5 produces "Score: 5". Text uses double quotes.
+
+str(5) converts a value to text. Text is limited to 256 characters.
+
+--- PAGE 23 ---
+Conditions
+
+if score >= 10
+  set score = 0
+else
+  set score = score + 1
+end
+
+Only one branch runs. else is optional.
+
+--- PAGE 24 ---
+Compare values
+
+== equal, != not equal
+< less, > greater
+<= at most, >= at least
+
+Use == to compare, = with var or set. true acts as 1; false acts as 0.
+
+--- PAGE 25 ---
+Boolean logic
+
+and: both are true
+or: either is true
+not: reverses truth
+
+if hp > 0 and score >= 10
+  set hp = hp + 1
+end
+
+! also means not.
+
+--- PAGE 26 ---
+Write clean code
+
+// This is a comment
+
+Put comments on their own lines. Empty lines and indentation are allowed. Indent inside events and if blocks to see which end closes them.
+
+--- PAGE 27 ---
+04 / Canvas
+
+The drawing area is 140 x 200. (0,0) is top-left. X grows right, Y grows down.
+
+Right edge: x=140. Bottom: y=200. Draw inside the area.
+
+--- PAGE 28 ---
+Draw text
+
+on draw
+  text 5,5,"Hello","#FFFFFF"
+end
+
+Arguments: x,y,message,color. Use one code line even if the book wraps it.
+
+--- PAGE 29 ---
+Draw shapes
+
+on draw
+  rect 10,30,40,20,"#00FF00"
+end
+
+Arguments: x,y,width,height,color. This draws a green rectangle.
+
+--- PAGE 30 ---
+Choose colors
+
+Hex is #RRGGBB.
+#FF0000 red
+#00FF00 green
+#0000FF blue
+#FFFFFF white
+#000000 black
+#FFD060 gold
+Mix values from 00 to FF.
+
+--- PAGE 31 ---
+Draw layers
+
+draw clears old shapes. Draw the background first, objects next and text on top. Later shapes cover earlier ones.
+
+Keep draw for graphics; change game state in tick or input.
+
+--- PAGE 32 ---
+Inputs
+
+touch_x, touch_y: last tap coordinates.
+key: last key code.
+ticks: update counter.
+width: 140. height: 200.
+
+These names are read-only.
+
+--- PAGE 33 ---
+Tap a rectangle
+
+A tap is inside a rectangle when x is at least its left and less than its right, and y is at least its top and less than its bottom.
+
+Use two nested if checks.
+
+--- PAGE 34 ---
+Project: Tap Trainer
+
+Goal: tap the green box to score. Touch outside should do nothing.
+
+Load Tap Trainer or type the code on the following pages. Book wrapping is not a new code line.
+
+--- PAGE 35 ---
+Tap Trainer 1
+
+app Tap Trainer
+color #264F70
+script
+var score = 0
+on draw
+  text 5,5,"Score: " + score,"#FFFFFF"
+  rect 45,75,50,40,"#00BB88"
+
+--- PAGE 36 ---
+Tap Trainer 2
+
+  text 55,90,"TAP","#FFFFFF"
+end
+on tap
+  if touch_x >= 45 and touch_x < 95
+    if touch_y >= 75 and touch_y < 115
+      set score = score + 1
+
+--- PAGE 37 ---
+Tap Trainer 3
+
+    end
+  end
+end
+
+--- PAGE 38 ---
+Try it yourself
+
+Make the box 60 wide, change its color, and give 2 points per tap. Update the right-edge check to match the new width.
+
+Test all four edges.
+
+--- PAGE 39 ---
+05 / Time
+
+on tick runs about every 100 ms while the game is rendered (~10 times/sec). It is not an exact clock.
+
+Use ticks or your own counter for timers.
+
+--- PAGE 40 ---
+Make motion
+
+var y = 0
+on tick
+  set y = y + 3
+end
+on draw
+  rect 40,y,20,20,"#FFFFFF"
+end
+
+Add a boundary check.
+
+--- PAGE 41 ---
+Boundaries
+
+if y >= 200
+  set y = 0
+end
+
+Keep objects on screen using clamp. A 20-wide player can move from 0 to 120.
+
+--- PAGE 42 ---
+Math helpers
+
+min(5,9) = 5
+max(5,9) = 9
+abs(-8) = 8
+clamp(150,0,120) = 120
+random(0,5): 0..5
+str(42): "42"
+
+random includes both ends.
+
+--- PAGE 43 ---
+Randomness
+
+Random positions make a game different each time. For a 20x20 object: random(0,120) for X and random(25,180) for Y.
+
+Reserve space for score text.
+
+--- PAGE 44 ---
+Functions
+
+function move()
+  set x = random(0,120)
+end
+
+Use call move() in an event or another function. Define functions at top level.
+
+--- PAGE 45 ---
+Function arguments
+
+function add(n)
+  set score = score + n
+end
+
+on tap
+  call add(5)
+end
+
+Parameters are local. No return values.
+
+--- PAGE 46 ---
+Repeat loop
+
+repeat 5
+  set score = score + 1
+end
+
+This runs five times. repeat must be 0 to 128.
+
+Use repeat for grids, patterns and counted tasks.
+
+--- PAGE 47 ---
+While loop
+
+while score < 10
+  set score = score + 1
+end
+
+A while loop checks its condition each time. It must finish within 128 iterations or the game pauses.
+
+--- PAGE 48 ---
+Nested loops
+
+Use repeat inside repeat to draw rows and columns. Reset the X variable at the start of each row. Do not exceed 120 draw commands.
+
+Try Grid Painter later.
+
+--- PAGE 49 ---
+06 / Timed Rush
+
+Build a 10-second target game. Each hit moves the target and adds a point. The timer stops the game.
+
+100 update ticks is about 10 seconds.
+
+--- PAGE 50 ---
+Timed Rush 1
+
+app Timed Rush
+color #335588
+script
+var score = 0
+var left = 100
+var x = 60
+var y = 90
+function move()
+  set x = random(0,120)
+
+--- PAGE 51 ---
+Timed Rush 2
+
+  set y = random(25,180)
+end
+on start
+  call move()
+end
+on tick
+  if left > 0
+    set left = left - 1
+  end
+end
+
+--- PAGE 52 ---
+Timed Rush 3
+
+on draw
+  text 4,3,"Score: "+score,"#FFFFFF"
+  text 4,14,"Time: "+(left+9)/10,"#FFFFFF"
+  if left > 0
+    rect x,y,20,20,"#FFD060"
+  else
+
+--- PAGE 53 ---
+Timed Rush 4
+
+    text 35,90,"TIME UP","#FFD060"
+  end
+end
+on tap
+  if left > 0
+    if touch_x >= x and touch_x < x+20
+      if touch_y >= y and touch_y < y+20
+
+--- PAGE 54 ---
+Timed Rush 5
+
+        set score = score + 1
+        call move()
+      end
+    end
+  end
+end
+
+--- PAGE 55 ---
+Review the game
+
+move chooses a new target. tick reduces left while positive. draw shows the countdown. tap checks the target only if time remains.
+
+(left+9)/10 rounds up.
+
+--- PAGE 56 ---
+Practice 2
+
+Change left to 200 for ~20 seconds. Make targets 15x15 and update every matching bound. Add a 5-point bonus for smaller targets.
+
+Test the time-up screen.
+
+--- PAGE 57 ---
+07 / Controls
+
+Use on tap for touch controls. For example set px = clamp(touch_x-10,0,120) centers a 20-wide player under your finger.
+
+--- PAGE 58 ---
+Keyboard input
+
+on key
+  if key == 263
+    set px = px - 10
+  end
+end
+
+263 = Left, 262 = Right, 65 = A, 68 = D, 32 = Space.
+
+--- PAGE 59 ---
+Key notes
+
+265 = Up, 264 = Down, 87 = W, 83 = S. Keyboard events are presses, not key-up events. Use tap controls too for phones.
+
+Test both device types.
+
+--- PAGE 60 ---
+Collision 1
+
+Two rectangles overlap if their X ranges AND Y ranges overlap. A 20-wide player at px overlaps enemy X at ex if ex < px+20 and ex+20 > px.
+
+--- PAGE 61 ---
+Collision 2
+
+For Y, use ey < py+20 and ey+20 > py. Combine both tests.
+
+Touching edges alone do not collide. On hit, reduce hp and respawn the enemy.
+
+--- PAGE 62 ---
+Game states
+
+Use hp > 0 as a playing condition. When hp reaches 0: stop movement, display GAME OVER and allow a restart.
+
+A restart sets values and spawns objects.
+
+--- PAGE 63 ---
+Difficulty
+
+Increase speed as score rises. For example min(12,3+score/3) caps speed at 12.
+
+Always test that the player has time to react.
+
+--- PAGE 64 ---
+High scores
+
+var best = 0
+set best = max(best,score)
+
+Do not reset best on an in-game restart. It is only remembered while this runtime is open. There is no persistent script save API.
+
+--- PAGE 65 ---
+08 / Sky Runner
+
+Dodge falling blocks. Tap or press arrows to move. Avoid collisions to earn points. Lose 3 HP and restart.
+
+Read the complete code across the next pages.
+
+--- PAGE 66 ---
+Sky Runner 1
+
+app Sky Runner
+color #233652
+script
+var px = 60
+var py = 160
+var ex = 60
+var ey = 25
+var speed = 3
+var score = 0
+var hp = 3
+var best = 0
+
+--- PAGE 67 ---
+Sky Runner 2
+
+function spawn()
+  set ex = random(0,120)
+  set ey = 25
+end
+function restart()
+  set px = 60
+  set score = 0
+  set hp = 3
+  set speed = 3
+  call spawn()
+
+--- PAGE 68 ---
+Sky Runner 3
+
+end
+on start
+  call restart()
+end
+on tick
+  if hp > 0
+    set ey = ey + speed
+    if ex < px+20 and ex+20 > px
+
+--- PAGE 69 ---
+Sky Runner 4
+
+      if ey < py+20 and ey+20 > py
+        set hp = hp - 1
+        call spawn()
+      end
+    end
+    if ey >= 200
+      set score = score + 1
+      set best = max(best,score)
+
+--- PAGE 70 ---
+Sky Runner 5
+
+      set speed = min(12,3+score/3)
+      call spawn()
+    end
+  end
+end
+on draw
+  rect 0,0,140,200,"#17283B"
+  text 4,3,"Score: "+score,"#FFFFFF"
+
+--- PAGE 71 ---
+Sky Runner 6
+
+  text 4,13,"HP: "+hp+" Best: "+best,"#FFFFFF"
+  if hp > 0
+    rect px,py,20,20,"#69D5AB"
+    rect ex,ey,20,20,"#E98663"
+    text 10,188,"Tap or use arrows","#FFFFFF"
+
+--- PAGE 72 ---
+Sky Runner 7
+
+  else
+    text 35,80,"GAME OVER","#FF9966"
+    rect 25,100,90,27,"#34556C"
+    text 42,110,"PLAY AGAIN","#FFFFFF"
+  end
+end
+on tap
+
+--- PAGE 73 ---
+Sky Runner 8
+
+  if hp > 0
+    set px = clamp(touch_x-10,0,120)
+  else
+    if touch_y >= 100 and touch_y < 127
+      if touch_x >= 25 and touch_x < 115
+        call restart()
+      end
+
+--- PAGE 74 ---
+Sky Runner 9
+
+    end
+  end
+end
+on key
+  if hp > 0
+    if key == 263 or key == 65
+      set px = max(0,px-12)
+    end
+
+--- PAGE 75 ---
+Sky Runner 10
+
+    if key == 262 or key == 68
+      set px = min(120,px+12)
+    end
+  end
+end
+
+--- PAGE 76 ---
+Understand Sky Runner
+
+Player: px,py. Enemy: ex,ey. spawn resets enemy. restart resets the round, not best. tick moves the enemy, checks collisions and handles passing the bottom.
+
+--- PAGE 77 ---
+Understand controls
+
+draw shows current score, health and players. tap moves the player or restarts. key moves left/right. Each input is bounded to 0..120.
+
+--- PAGE 78 ---
+Practice 3
+
+Add more HP, change colors and speed. Try a faster obstacle. For a smaller player, change its draw width, movement bounds and collision checks together.
+
+--- PAGE 79 ---
+09 / Grid Painter
+
+A grid uses rows and columns. Integer division can snap taps to tiles: (touch_x/20)*20.
+
+Open Grid Painter to see the full example.
+
+--- PAGE 80 ---
+Grid Painter 1
+
+app Grid Painter
+color #394C68
+script
+var x = 0
+var y = 0
+var mark_x = 0
+var mark_y = 0
+on draw
+  set y = 20
+  repeat 7
+    set x = 0
+
+--- PAGE 81 ---
+Grid Painter 2
+
+    repeat 7
+      rect x,y,18,18,"#34556C"
+      set x = x + 20
+    end
+    set y = y + 20
+  end
+  rect mark_x,mark_y+20,18,18,"#69D5AB"
+
+--- PAGE 82 ---
+Grid Painter 3
+
+  text 5,5,"Tap the grid","#FFFFFF"
+end
+on tap
+  if touch_y >= 20 and touch_y < 160
+    set mark_x = (touch_x/20)*20
+    set mark_y = ((touch_y-20)/20)*20
+
+--- PAGE 83 ---
+Grid Painter 4
+
+  end
+end
+
+--- PAGE 84 ---
+Plan larger games
+
+Sketch the screen. List variables, inputs, rules, and conditions. Then implement one feature at a time.
+
+For multiple enemies, use separate variables and reusable functions; arrays unavailable.
+
+--- PAGE 85 ---
+Game design exercise
+
+Make a coin collector: random coin position, player tap, score, timer, health, game over and restart. Start with Timed Rush. Add one feature at a time.
+
+--- PAGE 86 ---
+10 / Debugging
+
+Preview often. Fix syntax errors before adding features. Unexpected token usually means a typo or missing comma/quote. Missing end means a block is not closed.
+
+--- PAGE 87 ---
+Runtime problems
+
+Script paused means the code stopped after an error. Unknown variable: declare it first. Division by zero: check denominator. Check all loops can finish.
+
+--- PAGE 88 ---
+Debug with text
+
+text 4,4,"X: "+px,"#FFFFFF"
+
+Temporarily draw values to see what changes. Test minimum/maximum coordinates, loss, restart, repeated taps and time-out.
+
+--- PAGE 89 ---
+Limits 1
+
+Max 12,000 characters, 260 meaningful lines, 64 variables, 16 functions, 8 arguments per function.
+
+Names up to 24 chars. App titles up to 26 chars.
+
+--- PAGE 90 ---
+Limits 2
+
+Per event: 1500 steps, 120 draw commands, loops max 128, call depth 8. Block depth 12. Numbers bounded to +/-1,000,000. Keep code small.
+
+--- PAGE 91 ---
+Save files
+
+Studio > Save .pera. Choose a name. The file stays in perafone_scripts inside your Minecraft instance. Files lets you find and edit it later. Do not use .java.
+
+--- PAGE 92 ---
+Share an app
+
+Preview > Back to Studio > Save app. Open its detail page and Publish. Other phones/laptops in the same world/server can find the app in PeraStore.
+
+--- PAGE 93 ---
+Updates & safety
+
+Edit a copy to make a new version. Publish the new listing. Players install it themselves.
+
+Scripts cannot run Java, network requests, commands or read PC files.
+
+--- PAGE 94 ---
+AI help
+
+Use AI Build for ideas or code. Host must configure OPENAI_API_KEY and allow access. Never put your key in script code. Review the generated code before publishing.
+
+--- PAGE 95 ---
+Final challenge
+
+Create a new game with score, timer or HP, touch input, graphics, collision or a win rule, and restart. Test it on a phone and laptop, then publish it.
+
+You are a Pera developer!
+
+--- PAGE 96 ---
+Reference: structure
+
+app Name
+color #RRGGBB
+script
+var name = value
+on draw
+  text 0,0,"Hi","#FFFFFF"
+end
+
+All event/function/if/loop blocks end in end.
+
+--- PAGE 97 ---
+Reference: statements
+
+var, set, on, function, call, if, else, end, repeat, while, text, rect.
+
+Events: start, tick, draw, tap, key. Built-ins: abs, min, max, clamp, random, str.
+
+--- PAGE 98 ---
+11 / Java Runtime
+
+Open Java in PeraStore or Java Runtime on the laptop. Java Studio uses the real JDK compiler. Configure Minecraft to use a full JDK 21+. Build, then approve your app.
+
+--- PAGE 99 ---
+Create 3D games
+
+Choose 3D project for Prism Runner. Java PeraGame supports canvas graphics and 3D meshes, keyboard and touch. Java files and sockets work normally. Save source and build versions.
+
+--- PAGE 100 ---
+Java safety
+
+Local Java apps run in your Minecraft JVM with your PC permissions. Only approve code you trust. Store .pera apps stay sandboxed. Standalone games need their own runtime.

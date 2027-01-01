@@ -1,0 +1,38 @@
+app Timed Rush
+color #335588
+script
+var score = 0
+var left = 100
+var x = 60
+var y = 90
+function move()
+  set x = random(0,120)
+  set y = random(25,180)
+end
+on start
+  call move()
+end
+on tick
+  if left > 0
+    set left = left - 1
+  end
+end
+on draw
+  text 4,3,"Score: "+score,"#FFFFFF"
+  text 4,14,"Time: "+(left+9)/10,"#FFFFFF"
+  if left > 0
+    rect x,y,20,20,"#FFD060"
+  else
+    text 35,90,"TIME UP","#FFD060"
+  end
+end
+on tap
+  if left > 0
+    if touch_x >= x and touch_x < x+20
+      if touch_y >= y and touch_y < y+20
+        set score = score + 1
+        call move()
+      end
+    end
+  end
+end

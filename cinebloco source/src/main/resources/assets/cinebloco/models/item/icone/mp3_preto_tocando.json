@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "cinebloco:item/icone/mp3_preto_tocando"
+ }
+}

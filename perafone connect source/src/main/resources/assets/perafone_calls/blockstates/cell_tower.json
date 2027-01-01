@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "perafone_calls:block/cell_tower"
+    }
+  }
+}

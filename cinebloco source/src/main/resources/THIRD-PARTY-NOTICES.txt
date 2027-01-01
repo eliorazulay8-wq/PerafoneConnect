@@ -1,0 +1,37 @@
+CineBloco - third-party software / software de terceiros
+=========================================================
+
+[EN]
+
+VLC media player 3.0.23 (VideoLAN) - natives/windows-x64/vlc.zip
+  The mod carries an unmodified selection of the official VLC 3.0.23 files for Windows x64 (used only on Windows;
+  on Linux/macOS the mod uses the VLC 3 installed on the system).
+  License: GNU GPL v2 or later (VLC application and plugins) and GNU LGPL v2.1 or later (libVLC).
+  Full license text: COPYING.txt inside vlc.zip.
+  Corresponding source code: https://download.videolan.org/pub/videolan/vlc/3.0.23/vlc-3.0.23.tar.xz
+  https://www.videolan.org/
+
+yt-dlp - NOT bundled
+  To play links from YouTube and other sites, CineBloco downloads the official yt-dlp release from GitHub
+  (https://github.com/yt-dlp/yt-dlp/releases) on first use, into the "cinebloco" folder of the game directory, and
+  checks for a new version once a day. License: The Unlicense. The config can point to a yt-dlp of your own instead.
+
+Java Native Access (JNA) - provided by Minecraft, not bundled. License: Apache 2.0 / LGPL 2.1.
+
+
+[PT]
+
+VLC media player 3.0.23 (VideoLAN) - natives/windows-x64/vlc.zip
+  O mod leva uma seleção sem modificação dos arquivos oficiais do VLC 3.0.23 para Windows x64 (usados só no Windows;
+  no Linux/macOS o mod usa o VLC 3 instalado no sistema).
+  Licença: GNU GPL v2 ou posterior (aplicação e plugins do VLC) e GNU LGPL v2.1 ou posterior (libVLC).
+  Texto completo da licença: COPYING.txt dentro do vlc.zip.
+  Código-fonte correspondente: https://download.videolan.org/pub/videolan/vlc/3.0.23/vlc-3.0.23.tar.xz
+  https://www.videolan.org/
+
+yt-dlp - NÃO vem no mod
+  Para tocar links do YouTube e de outros sites, o CineBloco baixa a versão oficial do yt-dlp do GitHub
+  (https://github.com/yt-dlp/yt-dlp/releases) na primeira vez que precisa, para a pasta "cinebloco" do jogo, e procura
+  versão nova uma vez por dia. Licença: The Unlicense. Na config dá para usar um yt-dlp seu no lugar.
+
+Java Native Access (JNA) - vem com o Minecraft, não com o mod. Licença: Apache 2.0 / LGPL 2.1.

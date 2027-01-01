@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "cinebloco:item/icone/tablet_0",
+  "layer1": "cinebloco:item/icone/tablet_1"
+ }
+}

@@ -1,0 +1,28 @@
+BUILD INSTRUCTIONS
+1. Extract this ZIP completely to a normal folder.
+2. Install 64-bit Java 17.
+3. Double-click BUILD-JAR.bat.
+4. The BAT downloads Gradle 8.1.1 if needed and runs `clean build`.
+5. If successful, the mod JAR will be in build\libs.
+
+IMPORTANT
+This is CFR-decompiled/reconstructed source, not the creator's original
+Gradle project. It has no verified build configuration from the author.
+Decompilation can introduce source errors, and the original JAR may have
+contained bundled or externally supplied dependencies not represented here.
+Therefore the BAT creates a build attempt; a successful JAR is not guaranteed
+until any reported compilation/dependency errors are fixed.
+
+The original mod metadata states "All Rights Reserved" and credits Hiro Studios.
+Obtain permission before redistributing or publishing modified builds.
+
+
+FIXED BAT NOTE
+The updated BUILD-JAR.bat opens a persistent Command Prompt window,
+so it will not disappear immediately. It keeps the build output visible.
+
+
+BUILD-JAR.bat FIX 2
+This version runs directly in the BAT folder (no second Command Prompt launch).
+It prints the exact project folder and stores the full build log beside the BAT.
+Keep all ZIP contents together when extracting.
